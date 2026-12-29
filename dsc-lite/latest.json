@@ -1,9 +1,9 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "updateType": "JAR",
-  "jarUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/dsc-lite-v1.0.19/dsc-lite-1.0.19.jar",
-  "jarSha256": "86da778c9939a0f4661bf1cb8e94d11979edd87f4c1dd2861ed67eb0554a4fe1",
-  "installerUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/dsc-lite-v1.0.19/dsc-lite-1.0.19.exe",
-  "installerSha256": "3369771bdc0c6b2bdfc2c6ea9ee097782124f45a68117ee7cd8bca8b9156f62e",
-  "releasedAt": "2026-12-29T22:20:22Z"
+  "jarUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/dsc-lite-v1.0.20/dsc-lite-1.0.20.jar",
+  "jarSha256": "96d33962f9f5717255a46ebf299c9397d472fe1e645fe68841fd57e00b2e5a2a",
+  "installerUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/dsc-lite-v1.0.20/dsc-lite-1.0.20.exe",
+  "installerSha256": "fc9aae7de334637dc431d4f4c8e4f5ea0bb2747100156ad8dd2d90acc3a3c701",
+  "releasedAt": "2026-12-29T23:09:49Z"
 }
