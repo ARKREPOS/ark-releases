@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "updateType": "INSTALLER",
-  "jarUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/ark-neptune-lite-v1.0.1/ark-neptune-lite-1.0.1.jar",
-  "jarSha256": "2d3d731beca858a08559e0975c44b5e76481c9ef387f0266fe3d1adfff6a27c9",
-  "installerUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/ark-neptune-lite-v1.0.1/ark-neptune-lite-1.0.1.exe",
-  "installerSha256": "63a9160b60df49c582c4fc5e772fe7ed524b1ee5a947eea22a8b932236570c5b",
-  "releasedAt": "2026-12-31T18:15:39Z"
+  "jarUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/neptune-lite-v1.0.2/ark-neptune-lite-1.0.2.jar",
+  "jarSha256": "a134610d902e93d53d4d3fd20e6855e3446bcbf3e756a6823a0ccdde5c87162a",
+  "installerUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/neptune-lite-v1.0.2/neptune-lite-1.0.2.exe",
+  "installerSha256": "12ef21c4058c70b2b6a10ccb14ac80747a13e4dc170d3bf6e6225be3ad1a8444",
+  "releasedAt": "2026-12-31T21:49:31Z"
 }
