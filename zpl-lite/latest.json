@@ -1,0 +1,9 @@
+{
+  "version": "1.0.3",
+  "updateType": "INSTALLER",
+  "jarUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/zpl-lite-v1.0.3/ark-zpl-lite-1.0.3.jar",
+  "jarSha256": "e835a17d832a5b6192bc35b8735c1d88b072d1347c061cb1878c44212daef287",
+  "installerUrl": "https://github.com/ARKREPOS/ark-releases/releases/download/zpl-lite-v1.0.3/zpl-lite-1.0.3.exe",
+  "installerSha256": "3d22e4b8f9bfadd8d0821d8252336e5c73281172c3092011fe8b551333d5aa29",
+  "releasedAt": "2026-12-31T18:16:03Z"
+}
